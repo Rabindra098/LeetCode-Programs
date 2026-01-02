@@ -9,5 +9,8 @@
 	<classpathentry kind="src" path="09-Palindrome Number"/>
 	<classpathentry kind="src" path="13-Roman to Integer"/>
 	<classpathentry kind="src" path="14-Longest Common Prefix"/>
+	<classpathentry kind="src" path="20-Valid Parentheses"/>
+	<classpathentry kind="src" path="21-Merge Two Sorted Lists"/>
+	<classpathentry kind="src" path="26-Remove Duplicates from Sorted Array"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>
