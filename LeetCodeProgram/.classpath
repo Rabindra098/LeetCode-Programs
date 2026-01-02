@@ -5,6 +5,9 @@
 			<attribute name="module" value="true"/>
 		</attributes>
 	</classpathentry>
-	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="src" path="01-Two Sum"/>
+	<classpathentry kind="src" path="09-Palindrome Number"/>
+	<classpathentry kind="src" path="13-Roman to Integer"/>
+	<classpathentry kind="src" path="14-Longest Common Prefix"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>
