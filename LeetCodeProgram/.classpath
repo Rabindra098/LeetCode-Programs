@@ -12,5 +12,10 @@
 	<classpathentry kind="src" path="20-Valid Parentheses"/>
 	<classpathentry kind="src" path="21-Merge Two Sorted Lists"/>
 	<classpathentry kind="src" path="26-Remove Duplicates from Sorted Array"/>
+	<classpathentry kind="src" path="27-Remove Element"/>
+	<classpathentry kind="src" path="28-Index of the First Occurrence in a String"/>
+	<classpathentry kind="src" path="35-Search Insert Position"/>
+	<classpathentry kind="src" path="58-Length of Last Word"/>
+	<classpathentry kind="src" path="66-Plus One"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>
