@@ -17,5 +17,7 @@
 	<classpathentry kind="src" path="35-Search Insert Position"/>
 	<classpathentry kind="src" path="58-Length of Last Word"/>
 	<classpathentry kind="src" path="66-Plus One"/>
+	<classpathentry kind="src" path="Arrays-Programs"/>
+	<classpathentry kind="src" path="88-Merge Sorted Array"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>
